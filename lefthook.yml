@@ -1,0 +1,6 @@
+pre-commit:
+  jobs:
+    - name: oxlint
+      run: pnpm run lint
+    - name: oxfmt
+      run: pnpm run fmt
