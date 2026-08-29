@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "singleQuote": true,
+  "jsxSingleQuote": true,
+  "sortImports": true,
+  "sortTailwindcss": true,
+  "quoteProps": "consistent",
+  "printWidth": 121,
+  "ignorePatterns": []
+}
